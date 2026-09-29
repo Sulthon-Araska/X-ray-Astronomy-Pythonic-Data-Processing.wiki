@@ -2,7 +2,7 @@
 A collection of non-official Python-based data processing pipelines for ([HEASARC](https://heasarc.gsfc.nasa.gov/)-listed) X-ray astronomical observation missions. The goal of these pipelines is to streamline the process of accessing, calibrating, cleaning, extracting, correcting, and merging raw observational data into high-level scientific data products (images, light curves, and spectra) for each observation.
 
 **_Disclaimer!_**
-This repository is still in early development. _Currently_, the developer has no rigid milestones for continuous development and may update it when they have the time or urgency. Therefore, any improvements are highly welcomed!
+This repository is still in early development. _Currently_, the developer has no rigid milestones for continuous development and may update it when they have the time or urgency. Therefore, any improvements are highly welcome!
 
 
 ***
