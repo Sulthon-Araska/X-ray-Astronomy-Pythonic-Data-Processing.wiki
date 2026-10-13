@@ -1,1 +1,1 @@
-**_Disclaimer!_** This repository is still in early development. _Currently_, the developer has no rigid milestones for continuous development and may update it when they have the time or urgency. Therefore, any improvements are highly welcome!
+This repository is still in early development. _Currently_, the developer has no rigid milestones for continuous development and may update it when they have the time or urgency. Therefore, any improvements are highly welcome!
