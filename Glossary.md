@@ -28,3 +28,5 @@ This glossary collects the main scientific and technical terms used across this 
 | XMM-Newton | ESA’s X-ray Multi-Mirror Mission used for imaging, spectral, and timing studies of cosmic X-ray sources. |
 | XRONOS | A classic high-energy astrophysics timing-analysis package for light curves and variability products. |
 | XSPEC | A widely used software package for fitting and interpreting X-ray spectra with physical or phenomenological models. |
+
+<br>
