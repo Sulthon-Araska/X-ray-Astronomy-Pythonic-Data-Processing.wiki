@@ -12,9 +12,11 @@ As implied in the repository's name, users are expected to be familiar with **X-
    3. [Quick Start](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki#quick-start)
    4. [Background Story](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki#background-story)
 2. [Glossary](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki/Glossary)
-3. Introduction (TBA)
-4. Prerequisites (TBA)
-5. User Guide (TBA)
+3. [Getting Started](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki/Getting-Started)
+   1. [Requirements](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki/Getting-Started#requirements)
+   2. [Repository Contents](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki/Getting-Started#repository-contents)
+   3. [Basic Use](https://github.com/Sulthon-Araska/X-ray-Astronomy-Pythonic-Data-Processing/wiki/Getting-Started#basic-use)
+4. User Guide (TBA)
 
 <br>
 
